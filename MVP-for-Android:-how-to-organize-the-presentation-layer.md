@@ -1,4 +1,4 @@
-[Original Blog](http://antonioleiva.com/mvp-android/)
+[Original Blog](http://antonioleiva.com/mvp-android/) by [Antonio Leiva](https://antonioleiva.com/) | Apr 15, 2014 | 
 
 ### What is MVP?
 
@@ -30,4 +30,12 @@ The view, usually implemented by an Activity (it may be a Fragment, a View… de
 
 ### The model
 In an application with a good layered architecture, this model would only be the gateway to the domain layer or business logic. If we were using the Uncle Bob clean architecture , the model would probably be an interactor that implements a use case. But this is another topic that I’d like to discuss in future articles. For now, it is enough to see it as the provider of the data we want to display in the view.
+
+### An example
+As it is a bit lengthy to explain , I created an MVP example on Github consisting of a login screen that validates the data and allows access to a home with a list of items that are retrieved from the model. This article does not explain any code because it is quite simple, but if you see that you find it difficult to understand I may create another article explaining it in detail.
+
+[Go to MVP example on Github](https://github.com/antoniolg/androidmvp)
+
+### Conclusion
+Separating interface from logic in Android is not easy, but the Model-View-Presenter pattern makes a little easier to prevent our activities end up degrading into very coupled classes consisting on hundreds or even thousands of lines. In large applications it is essential to organize our code well. If not, it becomes impossible to maintain and extend.
 
