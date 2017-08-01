@@ -32,4 +32,42 @@
 
 `adb help`
 
-resorces: [Efficiency and fun from using ADB Shell, Part 1 - Basics](https://ar-g.github.io/ADB-Shell-Part-1/)
+Android Development tip: Easier login testing
+
+* **Start an activity**
+
+`adb shell am start PACKAGE_NAME/ACTIVITY_IN_PACKAGE`
+
+`adb shell am start PACKAGE_NAME/FULLY_QUALIFIED_ACTIVITY`
+
+`# example`
+
+`adb shell am start -n com.growingwiththeweb.example/.MainActivity`
+
+`adb shell am start -n com.growingwiththeweb.example/com.growingwiththeweb.example.MainActivity`
+
+* If you're working on an application with a login screen, you probably have to enter the credentials a lot.
+You can copy/paste the username or password, but you still have to enter one of them manually.
+It is possible to make this step a lot easier by using adb commands.
+Once your cursor is in the username edittext, run this:
+
+`adb shell input text yourusername;`
+`adb shell input keyevent 66;`
+`adb shell input text yourpassword;`
+
+This will enter yourusername in the first edittext, go on to the next one, and enter yourpassword
+
+* **Launch the default browser at a URL**
+
+`adb shell am start -a android.intent.action.VIEW -d URL`
+
+`# example`
+
+`adb shell am start -a android.intent.action.VIEW -d http://www.growingwiththeweb.com`
+
+resorces: 
+
+[Efficiency and fun from using ADB Shell, Part 1 - Basics](https://ar-g.github.io/ADB-Shell-Part-1/)
+
+[Handy adb commands for Android](http://www.growingwiththeweb.com/2014/01/handy-adb-commands-for-android.html)
+
