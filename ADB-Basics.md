@@ -1,0 +1,1 @@
+resorces: [Efficiency and fun from using ADB Shell, Part 1 - Basics](https://ar-g.github.io/ADB-Shell-Part-1/)
